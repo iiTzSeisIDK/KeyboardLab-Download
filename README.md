@@ -4,11 +4,12 @@
 
 Snap Tap, Tastenbelegung und Lichteffekte für mechanische Tastaturen unter Windows.
 
-**[KeyboardLab.exe herunterladen](https://github.com/iiTzSeisIDK/KeyboardLab-Download/releases/latest/download/KeyboardLab.exe)**
+**[Installer herunterladen](https://github.com/iiTzSeisIDK/KeyboardLab-Download/releases/latest/download/KeyboardLab-Setup.exe)**, installiert nur für dein Benutzerkonto, ohne Admin-Rechte.
 
-- Keine Installation: Leg die EXE in einen eigenen Ordner und starte sie.
+Lieber ohne Installation? [KeyboardLab.exe](https://github.com/iiTzSeisIDK/KeyboardLab-Download/releases/latest/download/KeyboardLab.exe) in einen eigenen Ordner legen und starten.
+
 - Neue Versionen holt sich das Programm beim Start selbst. Abschalten geht unter „Einstellungen“.
-- Die EXE ist nicht signiert, deshalb kann Windows beim ersten Start warnen.
+- Das Programm ist nicht signiert, deshalb kann Windows beim ersten Start warnen.
 
 ## Welche Tastaturen gehen?
 
